@@ -12,7 +12,7 @@ The classes org.springframework.boot.SpringApplication and org.springframework.b
 
 ## Solution
 
-
+```
 
 package com.example.demo;
 
@@ -52,7 +52,7 @@ SpringApplication.run(DemoApplication.class, args);
 
 It is also good practice to include the args argument in order to recognise command line properties.
 
-
+```
 
 # Q2. Annotation – Stereotype
 
@@ -72,7 +72,7 @@ Also, the classes List, ArrayList and Autowired are not imported. It is not advi
 
 ## Solution
 
-
+```
 
 @Service
 
@@ -128,7 +128,7 @@ public List findAll() { return new ArrayList<>(); }
 
 }
 
-
+```
 
 # Q3. Dependency Injection
 
@@ -148,7 +148,7 @@ An object is initially instantiated using a constructor. Field injection is then
 
 ## Solution 1: Constructor injection
 
-
+```
 
 @Service
 
@@ -220,7 +220,7 @@ gateway.init();   // runs after injection is complete
 
 }
 
-
+```
 
 # Q4. Dependency Injection – Ambiguity
 
@@ -240,7 +240,7 @@ Two beans exist which realise the Notifier interface. Since the constructor is e
 
 ## Solution 1: Apply the @Primary annotation to the default bean.
 
-
+```
 
 @Component
 
@@ -283,3 +283,4 @@ this.notifier = notifier;
 
 
 }
+```
